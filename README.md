@@ -1,34 +1,37 @@
 # 🪞 Smart Mirror
 
-A Python-based Smart Mirror dashboard designed to display useful everyday information through a clean, minimal interface.
+A Python-based Smart Mirror dashboard that transforms a regular display into a minimal, interactive information interface.
 
-The project transforms a regular display into an interactive information dashboard, showing the time, date, weather and daily tasks.
+The project brings together useful everyday information — including the current time, date, weather and daily tasks — in one place. It is being developed as a foundation for a physical smart mirror using a display and a two-way mirror.
 
 ## ✨ Features
 
 - **Live Clock:** Displays the current time with automatic updates.
 - **Date Display:** Shows the current day and date.
-- **Weather Updates:** Displays weather information for Delhi.
-- **To-Do List:** Add and manage daily tasks.
+- **Weather Updates:** Fetches weather information for Delhi using the Open-Meteo API.
+- **To-Do List:** Add and manage daily tasks directly from the dashboard.
 - **Task Management:** Mark tasks as completed.
-- **Minimal Dashboard:** Dark interface designed for a smart mirror display.
+- **Task Persistence:** Stores tasks locally using JSON so they remain available when the application is reopened.
+- **Minimal Dashboard:** Features a dark interface designed with smart mirror displays in mind.
 
 ## 🛠️ Tech Stack
 
-- Python
-- Tkinter
-- JSON
-- Open-Meteo Weather API
+| Technology | Purpose |
+|---|---|
+| Python | Core application logic |
+| Tkinter | Graphical user interface |
+| JSON | Local task storage |
+| Open-Meteo API | Weather data |
 
 ## 📁 Project Structure
 
 ```text
 Smart-Mirror/
 │
-├── main.py
-├── weather.py
-├── tasks.json
-└── README.md
+├── main.py       # Main dashboard and application logic
+├── weather.py    # Weather data retrieval
+├── tasks.json    # Local task storage
+└── README.md     # Project documentation
 ```
 
 ## ⚙️ Getting Started
@@ -36,23 +39,24 @@ Smart-Mirror/
 ### Prerequisites
 
 - Python 3.9 or above
+- Git
 - Visual Studio Code (optional)
 
 ### Installation
 
-1. Clone the repository:
+**1. Clone the repository**
 
 ```bash
 git clone https://github.com/manshitachaudhary-pixel/Smart-Mirror.git
 ```
 
-2. Navigate to the project directory:
+**2. Navigate to the project directory**
 
 ```bash
 cd Smart-Mirror
 ```
 
-3. Run the application:
+**3. Run the application**
 
 ```bash
 python3 main.py
@@ -61,9 +65,9 @@ python3 main.py
 ## 🔮 Future Improvements
 
 - Raspberry Pi integration.
-- Two-way mirror display setup.
-- Improved dashboard customisation.
-- Additional smart home features.
+- Physical two-way mirror display setup.
+- Additional dashboard customisation.
+- Integration with more smart home features.
 
 ## 👩‍💻 Developer
 
