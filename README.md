@@ -4,6 +4,13 @@ A Python-based Smart Mirror dashboard that transforms a regular display into a m
 
 The project brings together useful everyday information — including the current time, date, weather and daily tasks — in one place. It is being developed as a foundation for a physical smart mirror using a display and a two-way mirror.
 
+## 🖥️ Demo
+
+A preview of the Smart Mirror dashboard will be added here.
+
+<!-- Add a screenshot of the running application here -->
+<!-- ![Smart Mirror Dashboard](screenshots/smart-mirror-preview.png) -->
+
 ## ✨ Features
 
 - **Live Clock:** Displays the current time with automatic updates.
